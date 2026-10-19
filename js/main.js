@@ -5,6 +5,8 @@
 document.addEventListener('DOMContentLoaded', () => {
   /* Initialize all modules */
   const starField = new StarField('stars-canvas');
+  const languageManager = new LanguageManager();
+  window.languageManager = languageManager;
   const themeManager = new ThemeManager();
   const navigation = new Navigation();
   const projectFilters = new ProjectFilters();

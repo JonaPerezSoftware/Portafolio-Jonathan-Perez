@@ -22,6 +22,11 @@ class ThemeManager {
     }
 
     this.toggleBtn?.addEventListener('click', () => this.toggle());
+
+    /* Update aria labels when language changes */
+    document.addEventListener('languagechange', () => {
+      this.updateIcon(this.getTheme());
+    });
   }
 
   getTheme() {
@@ -53,14 +58,16 @@ class ThemeManager {
   updateIcon(theme) {
     if (!this.toggleIcon) return;
 
+    const isEn = document.documentElement.getAttribute('lang') === 'en';
+
     if (theme === 'light') {
       this.toggleIcon.textContent = '🌙';
-      this.toggleBtn.setAttribute('aria-label', 'Cambiar a tema oscuro');
-      this.toggleBtn.title = 'Tema oscuro';
+      this.toggleBtn.setAttribute('aria-label', isEn ? 'Switch to dark theme' : 'Cambiar a tema oscuro');
+      this.toggleBtn.title = isEn ? 'Dark theme' : 'Tema oscuro';
     } else {
       this.toggleIcon.textContent = '☀️';
-      this.toggleBtn.setAttribute('aria-label', 'Cambiar a tema claro');
-      this.toggleBtn.title = 'Tema claro';
+      this.toggleBtn.setAttribute('aria-label', isEn ? 'Switch to light theme' : 'Cambiar a tema claro');
+      this.toggleBtn.title = isEn ? 'Light theme' : 'Tema claro';
     }
   }
 

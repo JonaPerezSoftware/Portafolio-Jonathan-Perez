@@ -40,15 +40,19 @@
 
       <nav aria-label="Navegación Design System">
         <ul class="navbar__menu" id="nav-menu" role="menubar">
-          <li role="none"><a href="index.html" class="navbar__link" role="menuitem">← Portafolio</a></li>
-          <li role="none"><a href="#colores" class="navbar__link" role="menuitem">Colores</a></li>
-          <li role="none"><a href="#tipografia" class="navbar__link" role="menuitem">Tipografía</a></li>
-          <li role="none"><a href="#espaciado" class="navbar__link" role="menuitem">Espaciado</a></li>
-          <li role="none"><a href="#componentes" class="navbar__link" role="menuitem">Componentes</a></li>
+          <li role="none"><a href="index.html" class="navbar__link" role="menuitem" data-i18n="ds.navPortfolio">← Portafolio</a></li>
+          <li role="none"><a href="#colores" class="navbar__link" role="menuitem" data-i18n="ds.navColors">Colores</a></li>
+          <li role="none"><a href="#tipografia" class="navbar__link" role="menuitem" data-i18n="ds.navTypography">Tipografía</a></li>
+          <li role="none"><a href="#espaciado" class="navbar__link" role="menuitem" data-i18n="ds.navSpacing">Espaciado</a></li>
+          <li role="none"><a href="#componentes" class="navbar__link" role="menuitem" data-i18n="ds.navComponents">Componentes</a></li>
         </ul>
       </nav>
 
       <div class="navbar__actions">
+        <button class="navbar__lang-toggle" id="lang-toggle" aria-label="Cambiar idioma a inglés" title="Cambiar a inglés">
+          <span class="lang-icon" aria-hidden="true">🌐</span>
+          <span class="lang-text" id="lang-current">ES</span>
+        </button>
         <button class="navbar__theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
           <span class="theme-icon">☀️</span>
         </button>
@@ -69,13 +73,13 @@
     <div class="container">
 
       <!-- Page Header -->
-      <a href="index.html" class="ds-back-link">← Volver al portafolio</a>
+      <a href="index.html" class="ds-back-link" data-i18n="ds.back">← Volver al portafolio</a>
 
       <div class="section__header" style="text-align:left;margin-bottom:var(--space-3xl)">
         <span class="section__subtitle">// Design System</span>
-        <h1>Sistema de Diseño</h1>
+        <h1 data-i18n="ds.title">Sistema de Diseño</h1>
         <div class="section__divider" style="margin-left:0"></div>
-        <p class="section__description" style="margin-left:0">
+        <p class="section__description" style="margin-left:0" data-i18n="ds.desc">
           Documentación de las decisiones visuales y componentes reutilizables del portafolio.
           Este sistema garantiza consistencia a lo largo de todo el proyecto.
         </p>
@@ -599,6 +603,7 @@
   <button class="scroll-top" id="scroll-top-btn" aria-label="Volver al inicio">↑</button>
 
   <!-- Scripts -->
+  <script src="js/i18n.js"></script>
   <script src="js/stars.js"></script>
   <script src="js/theme.js"></script>
   <script src="js/navigation.js"></script>
@@ -606,6 +611,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       new StarField('stars-canvas');
+      new LanguageManager();
       new ThemeManager();
       new Navigation();
       new ScrollAnimations();
@@ -614,3 +620,4 @@
 
 </body>
 </html>
+

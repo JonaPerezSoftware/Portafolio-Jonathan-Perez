@@ -12,12 +12,13 @@ Portafolio personal de desarrollo web construido como sitio web estático con un
 
 Sitio web tipo **Single Page Application** (SPA estática) que presenta mi perfil profesional, habilidades técnicas, proyectos destacados e información de contacto. Diseñado con un enfoque visual moderno que incluye:
 
+- **Soporte bilingüe (Español / Inglés)** con cambio instantáneo de idioma, persistencia en `localStorage` y animaciones fluidas.
 - **Modo oscuro y claro** con transición suave y persistencia en `localStorage`.
 - **Campo de estrellas animado** en canvas como fondo inmersivo.
 - **Animaciones de scroll** con Intersection Observer para revelación progresiva de secciones.
 - **Filtros interactivos** tanto para habilidades (por categoría) como para proyectos (por tecnología).
-- **Modal de detalles** para cada proyecto con galería de imágenes/video y descripción extendida.
-- **Formulario de contacto** con validación en tiempo real.
+- **Modal de detalles** para cada proyecto con galería de imágenes/video y descripción extendida bilingüe.
+- **Formulario de contacto** con validación en tiempo real en ambos idiomas.
 - **Diseño 100% responsivo** adaptado a desktop, tablet y móvil.
 
 ---
@@ -28,7 +29,7 @@ Sitio web tipo **Single Page Application** (SPA estática) que presenta mi perfi
 |-----------|-------------|
 | **Estructura** | HTML5 semántico |
 | **Estilos** | CSS3 vanilla (variables CSS, grid, flexbox, glassmorphism, gradientes) |
-| **Lógica** | JavaScript ES6+ (clases, módulos, Intersection Observer, Canvas API) |
+| **Lógica** | JavaScript ES6+ (clases, módulos, i18n, Intersection Observer, Canvas API) |
 | **Diseño** | Sistema de diseño propio con tokens (colores, tipografía, espaciado, sombras) |
 | **Tipografía** | [Inter](https://fonts.google.com/specimen/Inter), [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), [Fira Code](https://fonts.google.com/specimen/Fira+Code) (Google Fonts) |
 | **Iconos** | Emojis nativos Unicode |
@@ -57,6 +58,7 @@ portfolio/
 │   └── design-system.css      # Estilos exclusivos de la guía de diseño
 ├── js/
 │   ├── main.js                # Controlador principal (inicialización)
+│   ├── i18n.js                # Sistema de internacionalización y traducciones (ES / EN)
 │   ├── stars.js               # Campo de estrellas en canvas
 │   ├── theme.js               # Gestión del tema oscuro/claro
 │   ├── navigation.js          # Navbar, scroll suave, menú móvil

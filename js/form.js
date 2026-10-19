@@ -1,5 +1,5 @@
 /* ============================================
-   FORM — Contact Form Validation
+   FORM — Contact Form Validation (Bilingual)
    ============================================ */
 
 class FormValidator {
@@ -8,31 +8,36 @@ class FormValidator {
     this.submitBtn = this.form?.querySelector('button[type="submit"]');
     this.successMessage = document.getElementById('form-success');
 
-    this.rules = {
+    this.init();
+  }
+
+  getRules() {
+    const isEn = document.documentElement.getAttribute('lang') === 'en';
+    return {
       name: {
         required: true,
         minLength: 2,
         maxLength: 100,
         messages: {
-          required: 'El nombre es obligatorio.',
-          minLength: 'El nombre debe tener al menos 2 caracteres.',
-          maxLength: 'El nombre no puede exceder 100 caracteres.',
+          required: isEn ? 'Name is required.' : 'El nombre es obligatorio.',
+          minLength: isEn ? 'Name must have at least 2 characters.' : 'El nombre debe tener al menos 2 caracteres.',
+          maxLength: isEn ? 'Name cannot exceed 100 characters.' : 'El nombre no puede exceder 100 caracteres.',
         },
       },
       email: {
         required: true,
         pattern: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
         messages: {
-          required: 'El correo electrónico es obligatorio.',
-          pattern: 'Por favor ingresa un correo válido.',
+          required: isEn ? 'Email address is required.' : 'El correo electrónico es obligatorio.',
+          pattern: isEn ? 'Please enter a valid email address.' : 'Por favor ingresa un correo válido.',
         },
       },
       subject: {
         required: true,
         minLength: 3,
         messages: {
-          required: 'El asunto es obligatorio.',
-          minLength: 'El asunto debe tener al menos 3 caracteres.',
+          required: isEn ? 'Subject is required.' : 'El asunto es obligatorio.',
+          minLength: isEn ? 'Subject must have at least 3 characters.' : 'El asunto debe tener al menos 3 caracteres.',
         },
       },
       message: {
@@ -40,21 +45,21 @@ class FormValidator {
         minLength: 10,
         maxLength: 2000,
         messages: {
-          required: 'El mensaje es obligatorio.',
-          minLength: 'El mensaje debe tener al menos 10 caracteres.',
-          maxLength: 'El mensaje no puede exceder 2000 caracteres.',
+          required: isEn ? 'Message is required.' : 'El mensaje es obligatorio.',
+          minLength: isEn ? 'Message must have at least 10 characters.' : 'El mensaje debe tener al menos 10 caracteres.',
+          maxLength: isEn ? 'Message cannot exceed 2000 characters.' : 'El mensaje no puede exceder 2000 caracteres.',
         },
       },
     };
-
-    this.init();
   }
 
   init() {
     if (!this.form) return;
 
+    const fieldNames = ['name', 'email', 'subject', 'message'];
+
     /* Real-time validation on blur */
-    Object.keys(this.rules).forEach(fieldName => {
+    fieldNames.forEach(fieldName => {
       const input = this.form.querySelector(`[name="${fieldName}"]`);
       if (input) {
         input.addEventListener('blur', () => this.validateField(fieldName));
@@ -73,15 +78,33 @@ class FormValidator {
       e.preventDefault();
       this.handleSubmit();
     });
+
+    /* Revalidate and update submit button on language change */
+    document.addEventListener('languagechange', () => {
+      const isEn = document.documentElement.getAttribute('lang') === 'en';
+      if (this.submitBtn && !this.submitBtn.disabled) {
+        this.submitBtn.innerHTML = isEn ? '🚀 Send Message' : '🚀 Enviar Mensaje';
+      }
+
+      /* Re-evaluate any active error message in the new language */
+      fieldNames.forEach(fieldName => {
+        const input = this.form.querySelector(`[name="${fieldName}"]`);
+        const group = input?.closest('.form-group');
+        if (group?.classList.contains('form-group--error')) {
+          this.validateField(fieldName);
+        }
+      });
+    });
   }
 
   validateField(fieldName) {
-    const rule = this.rules[fieldName];
+    const rules = this.getRules();
+    const rule = rules[fieldName];
     const input = this.form.querySelector(`[name="${fieldName}"]`);
     const group = input?.closest('.form-group');
     const errorEl = group?.querySelector('.form-error');
 
-    if (!input || !group) return true;
+    if (!input || !group || !rule) return true;
 
     const value = input.value.trim();
     let isValid = true;
@@ -124,8 +147,7 @@ class FormValidator {
 
   validateAll() {
     let allValid = true;
-
-    Object.keys(this.rules).forEach(fieldName => {
+    ['name', 'email', 'subject', 'message'].forEach(fieldName => {
       const isValid = this.validateField(fieldName);
       if (!isValid) allValid = false;
     });
@@ -141,9 +163,11 @@ class FormValidator {
       return;
     }
 
+    const isEn = document.documentElement.getAttribute('lang') === 'en';
+
     /* Simulate form submission */
     this.submitBtn.disabled = true;
-    this.submitBtn.innerHTML = '<span class="btn-spinner"></span> Enviando...';
+    this.submitBtn.innerHTML = `<span class="btn-spinner"></span> ${isEn ? 'Sending...' : 'Enviando...'}`;
 
     setTimeout(() => {
       /* Show success message */
@@ -154,10 +178,11 @@ class FormValidator {
 
       /* Reset after a delay */
       setTimeout(() => {
+        const currentIsEn = document.documentElement.getAttribute('lang') === 'en';
         this.form.reset();
         this.form.style.display = '';
         this.submitBtn.disabled = false;
-        this.submitBtn.innerHTML = '🚀 Enviar Mensaje';
+        this.submitBtn.innerHTML = currentIsEn ? '🚀 Send Message' : '🚀 Enviar Mensaje';
         this.successMessage?.classList.remove('visible');
 
         /* Clear all validation states */

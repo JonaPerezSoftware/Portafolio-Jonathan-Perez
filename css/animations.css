@@ -211,6 +211,20 @@
   animation: fadeInUp 0.8s ease 1.2s both, float 3s ease-in-out 2s infinite;
 }
 
+/* ── Spin Animation (Theme / Lang Toggle) ── */
+@keyframes spinOnce {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  animation: spinOnce 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
 /* ── Reduced Motion ── */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -227,3 +241,4 @@
     transform: none;
   }
 }
+
