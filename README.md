@@ -18,7 +18,6 @@ Sitio web tipo **Single Page Application** (SPA estática) que presenta mi perfi
 - **Animaciones de scroll** con Intersection Observer para revelación progresiva de secciones.
 - **Filtros interactivos** tanto para habilidades (por categoría) como para proyectos (por tecnología).
 - **Modal de detalles** para cada proyecto con galería de imágenes/video y descripción extendida bilingüe.
-- **Formulario de contacto** con validación en tiempo real en ambos idiomas.
 - **Diseño 100% responsivo** adaptado a desktop, tablet y móvil.
 
 ---
@@ -64,7 +63,6 @@ portfolio/
 │   ├── navigation.js          # Navbar, scroll suave, menú móvil
 │   ├── filters.js             # Filtros de proyectos y habilidades
 │   ├── modal.js               # Modal de detalles de proyecto (imágenes y video)
-│   ├── form.js                # Validación del formulario de contacto
 │   └── animations.js          # Intersection Observer para animaciones de scroll
 └── screenshots/               # Capturas de pantalla
 ```
@@ -142,7 +140,7 @@ Si usas Visual Studio Code, instala la extensión **Live Server** y haz clic der
 ### 📬 Contacto
 
 <p align="center">
-  <img src="screenshots/contact.png" alt="Sección de Contacto con formulario" width="90%">
+  <img src="screenshots/contact.png" alt="Sección de Contacto" width="90%">
 </p>
 
 ---

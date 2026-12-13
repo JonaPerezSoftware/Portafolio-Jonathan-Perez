@@ -119,11 +119,6 @@
   .skills__grid > * {
     max-width: 220px;
   }
-
-  /* Contact */
-  .contact__form-wrapper {
-    padding: var(--space-xl);
-  }
 }
 
 /* ══════════════════════════════════════════════
@@ -190,8 +185,8 @@
     padding: var(--space-2xs) var(--space-sm);
   }
 
-  .contact__form-wrapper {
-    padding: var(--space-lg);
+  .contact__methods {
+    grid-template-columns: 1fr;
   }
 
   .contact__socials {

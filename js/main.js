@@ -12,7 +12,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectFilters = new ProjectFilters();
   const skillsFilter = new SkillsFilter();
   const projectModal = new ProjectModal();
-  const formValidator = new FormValidator('contact-form');
   const scrollAnimations = new ScrollAnimations();
 
   /* Log initialization */

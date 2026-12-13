@@ -6,7 +6,7 @@ const translations = {
   es: {
     meta: {
       title: "Jonathan Pérez | Portafolio — Software Engineering",
-      description: "Portafolio de Jonathan Abraham Pérez Chiquito — Estudiante de Ingeniería de Software. Desarrollo web, proyectos y habilidades técnicas."
+      description: "Portafolio de Jonathan Abraham Pérez Chiquito — Ingeniero de Software egresado de la UNEMI. Desarrollo web, proyectos y habilidades técnicas."
     },
     nav: {
       home: "Inicio",
@@ -26,7 +26,7 @@ const translations = {
     },
     hero: {
       greeting: "👋 ¡Hola! Soy",
-      title: "Estudiante de Ingeniería de Software • Desarrollo Web",
+      title: "Ingeniero de Software • Desarrollo Web",
       btnProjects: "🌟 Ver Proyectos",
       btnContact: "📬 Contáctame",
       scroll: "Scroll"
@@ -34,9 +34,9 @@ const translations = {
     about: {
       subtitle: "// Sobre Mí",
       title: "Conóceme",
-      bio: "Soy estudiante de Ingeniería de Software apasionado por crear experiencias digitales que generen impacto. Me especializo en desarrollo web, combinando creatividad con código limpio para construir soluciones funcionales y visualmente atractivas. Actualmente enfocado en expandir mis habilidades en frameworks modernos de frontend y backend.",
+      bio: "Soy Ingeniero de Software egresado de la Universidad Estatal de Milagro (UNEMI), apasionado por crear experiencias digitales que generen impacto. Me especializo en desarrollo web, combinando creatividad con código limpio para construir soluciones funcionales y visualmente atractivas. Actualmente enfocado en expandir mis habilidades en frameworks modernos de frontend y backend.",
       detailEducationLabel: "Formación",
-      detailEducationValue: "Ingeniería de Software",
+      detailEducationValue: "Ingeniería de Software — UNEMI",
       detailFocusLabel: "Enfoque",
       detailFocusValue: "Desarrollo Web",
       detailInterestsLabel: "Intereses",
@@ -98,31 +98,7 @@ const translations = {
       title: "¿Hablamos?",
       description: "¿Tienes un proyecto en mente o quieres colaborar? ¡Escríbeme!",
       asideTitle: "Conectemos",
-      asideText: "Estoy disponible para proyectos freelance, colaboraciones académicas o simplemente para conversar sobre tecnología.",
-      formNameLabel: "Nombre completo",
-      formNamePlaceholder: "Tu nombre",
-      formEmailLabel: "Correo electrónico",
-      formEmailPlaceholder: "tu@email.com",
-      formSubjectLabel: "Asunto",
-      formSubjectPlaceholder: "¿De qué quieres hablar?",
-      formMessageLabel: "Mensaje",
-      formMessagePlaceholder: "Cuéntame sobre tu proyecto o idea...",
-      btnSubmit: "🚀 Enviar Mensaje",
-      btnSubmitting: "Enviando...",
-      successTitle: "¡Mensaje enviado!",
-      successText: "Gracias por escribirme. Te responderé lo antes posible."
-    },
-    validation: {
-      nameRequired: "El nombre es obligatorio.",
-      nameMin: "El nombre debe tener al menos 2 caracteres.",
-      nameMax: "El nombre no puede exceder 100 caracteres.",
-      emailRequired: "El correo electrónico es obligatorio.",
-      emailPattern: "Por favor ingresa un correo válido.",
-      subjectRequired: "El asunto es obligatorio.",
-      subjectMin: "El asunto debe tener al menos 3 caracteres.",
-      messageRequired: "El mensaje es obligatorio.",
-      messageMin: "El mensaje debe tener al menos 10 caracteres.",
-      messageMax: "El mensaje no puede exceder 2000 caracteres."
+      asideText: "Estoy disponible para oportunidades laborales, proyectos freelance o simplemente para conversar sobre tecnología."
     },
     footer: {
       text: "Diseñado y desarrollado por",
@@ -168,7 +144,7 @@ const translations = {
   en: {
     meta: {
       title: "Jonathan Pérez | Portfolio — Software Engineering",
-      description: "Portfolio of Jonathan Abraham Pérez Chiquito — Software Engineering Student. Web development, projects, and technical skills."
+      description: "Portfolio of Jonathan Abraham Pérez Chiquito — Software Engineer, UNEMI graduate. Web development, projects, and technical skills."
     },
     nav: {
       home: "Home",
@@ -188,7 +164,7 @@ const translations = {
     },
     hero: {
       greeting: "👋 Hi! I'm",
-      title: "Software Engineering Student • Web Development",
+      title: "Software Engineer • Web Development",
       btnProjects: "🌟 View Projects",
       btnContact: "📬 Contact Me",
       scroll: "Scroll"
@@ -196,9 +172,9 @@ const translations = {
     about: {
       subtitle: "// About Me",
       title: "Get to Know Me",
-      bio: "I am a Software Engineering student passionate about crafting digital experiences that make an impact. I specialize in web development, combining creativity with clean code to build functional and visually appealing solutions. Currently focused on expanding my skills in modern frontend and backend frameworks.",
+      bio: "I am a Software Engineer graduated from the State University of Milagro (UNEMI), passionate about crafting digital experiences that make an impact. I specialize in web development, combining creativity with clean code to build functional and visually appealing solutions. Currently focused on expanding my skills in modern frontend and backend frameworks.",
       detailEducationLabel: "Education",
-      detailEducationValue: "Software Engineering",
+      detailEducationValue: "Software Engineering — UNEMI",
       detailFocusLabel: "Focus",
       detailFocusValue: "Web Development",
       detailInterestsLabel: "Interests",
@@ -260,31 +236,7 @@ const translations = {
       title: "Let's Talk",
       description: "Have a project in mind or want to collaborate? Get in touch!",
       asideTitle: "Let's Connect",
-      asideText: "I am available for freelance projects, academic collaborations, or simply discussing technology.",
-      formNameLabel: "Full Name",
-      formNamePlaceholder: "Your name",
-      formEmailLabel: "Email Address",
-      formEmailPlaceholder: "you@email.com",
-      formSubjectLabel: "Subject",
-      formSubjectPlaceholder: "What would you like to talk about?",
-      formMessageLabel: "Message",
-      formMessagePlaceholder: "Tell me about your project or idea...",
-      btnSubmit: "🚀 Send Message",
-      btnSubmitting: "Sending...",
-      successTitle: "Message sent!",
-      successText: "Thank you for reaching out. I will get back to you as soon as possible."
-    },
-    validation: {
-      nameRequired: "Name is required.",
-      nameMin: "Name must have at least 2 characters.",
-      nameMax: "Name cannot exceed 100 characters.",
-      emailRequired: "Email address is required.",
-      emailPattern: "Please enter a valid email address.",
-      subjectRequired: "Subject is required.",
-      subjectMin: "Subject must have at least 3 characters.",
-      messageRequired: "Message is required.",
-      messageMin: "Message must have at least 10 characters.",
-      messageMax: "Message cannot exceed 2000 characters."
+      asideText: "I am available for job opportunities, freelance projects, or simply discussing technology."
     },
     footer: {
       text: "Designed and developed by",
