@@ -74,8 +74,10 @@ class ThemeManager {
   updateStarsVisibility(theme) {
     const canvas = document.getElementById('stars-canvas');
     if (canvas) {
-      canvas.style.opacity = theme === 'light' ? '0.15' : '1';
+      /* The starfield picks its own light/dark colors */
+      canvas.style.opacity = '1';
     }
+    document.dispatchEvent(new CustomEvent('themechange', { detail: { theme } }));
   }
 }
 

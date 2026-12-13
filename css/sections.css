@@ -89,8 +89,8 @@
 .hero__particle {
   position: absolute;
   border-radius: 50%;
-  opacity: 0.3;
-  animation: float 6s ease-in-out infinite;
+  opacity: 0.18;
+  filter: blur(20px);
 }
 
 .hero__particle--1 {
@@ -112,12 +112,7 @@
 }
 
 .hero__particle--3 {
-  width: 150px;
-  height: 150px;
-  background: radial-gradient(circle, rgba(245, 158, 11, 0.2) 0%, transparent 70%);
-  top: 40%;
-  left: 20%;
-  animation-delay: 4s;
+  display: none;
 }
 
 /* ══════════════════════════════════════════════
@@ -125,7 +120,8 @@
    ══════════════════════════════════════════════ */
 
 .about {
-  background: var(--gradient-dark);
+  background: var(--bg-section-tint);
+  border-block: 1px solid var(--color-border);
 }
 
 .about__grid {
@@ -294,7 +290,8 @@
    ══════════════════════════════════════════════ */
 
 .contact {
-  background: var(--gradient-dark);
+  background: var(--bg-section-tint);
+  border-top: 1px solid var(--color-border);
 }
 
 .contact__grid {
