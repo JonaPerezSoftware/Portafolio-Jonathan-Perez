@@ -22,6 +22,80 @@ class ProjectModal {
     this.currentAlertProjectId = null;
 
     this.projectsData = {
+      nexomail: {
+        title: {
+          es: 'NexoMail — Asistente de correo con IA, seguro por diseño',
+          en: 'NexoMail — Secure-by-Design AI Email Assistant'
+        },
+        image: 'assets/images/nexomail-01-phishing.jpg',
+        images: [
+          {
+            src: 'assets/images/nexomail-01-phishing.jpg',
+            alt: { es: 'Detección de phishing en la bandeja', en: 'Phishing detection in the inbox' },
+            caption: { es: 'Detección de phishing: enlaces engañosos, enlaces sin HTTPS y acortadores que ocultan el destino, con nivel de riesgo y opción de verificar por otro canal.', en: 'Phishing detection: deceptive links, non-HTTPS links and shorteners hiding the destination, with a risk level and an option to verify through another channel.' }
+          },
+          {
+            src: 'assets/images/nexomail-02-dmarc.jpg',
+            alt: { es: 'Remitente no verificado por DMARC', en: 'Sender not verified by DMARC' },
+            caption: { es: 'Verificación del remitente (SPF, DKIM y DMARC) y detección de dominios que imitan a bancos y marcas conocidas.', en: 'Sender verification (SPF, DKIM and DMARC) and detection of domains impersonating banks and well-known brands.' }
+          },
+          {
+            src: 'assets/images/nexomail-03-fraude-cuenta.jpg',
+            alt: { es: 'Alerta de fraude de cambio de cuenta bancaria', en: 'Bank account change fraud alert' },
+            caption: { es: 'Alerta de fraude por cambio de cuenta bancaria e hilo de conversación secuestrado por un dominio parecido.', en: 'Bank account change fraud alert and a conversation thread hijacked by a look-alike domain.' }
+          },
+          {
+            src: 'assets/images/nexomail-04-acciones.jpg',
+            alt: { es: 'Acciones pendientes de aprobación', en: 'Actions pending approval' },
+            caption: { es: 'Human-in-the-loop: el agente solo propone; nada se envía, borra ni recupera hasta que el usuario lo aprueba.', en: 'Human-in-the-loop: the agent only proposes; nothing is sent, deleted or restored until the user approves it.' }
+          },
+          {
+            src: 'assets/images/nexomail-05-consentimiento.jpg',
+            alt: { es: 'Consentimiento antes de conectar Gmail', en: 'Consent before connecting Gmail' },
+            caption: { es: 'Consentimiento informado antes de conectar la cuenta: qué datos se usan, dónde se guardan y cómo borrarlos.', en: 'Informed consent before connecting the account: what data is used, where it is stored and how to delete it.' }
+          },
+          {
+            src: 'assets/images/nexomail-06-auditoria.jpg',
+            alt: { es: 'Historial de auditoría', en: 'Audit history' },
+            caption: { es: 'Auditoría completa: cada consulta, propuesta, aprobación, rechazo o error queda registrado y se puede exportar.', en: 'Full audit trail: every query, proposal, approval, rejection or error is recorded and can be exported.' }
+          },
+          {
+            src: 'assets/images/nexomail-07-chat.jpg',
+            alt: { es: 'Chat con el agente', en: 'Chat with the agent' },
+            caption: { es: 'Chat con el agente: resumen del día que señala los correos peligrosos y advierte no abrir sus enlaces.', en: 'Chat with the agent: a daily summary that flags dangerous emails and warns against opening their links.' }
+          },
+          {
+            src: 'assets/images/nexomail-08-redactar.jpg',
+            alt: { es: 'Redactar un correo nuevo', en: 'Composing a new email' },
+            caption: { es: 'Redacción con formato, Cc y adjuntos; el envío queda como propuesta en Acciones hasta aprobarlo.', en: 'Rich-text compose with Cc and attachments; sending stays as a proposal in Actions until approved.' }
+          },
+          {
+            src: 'assets/images/nexomail-09-modelo-ia.jpg',
+            alt: { es: 'Ajustes del modelo de IA', en: 'AI model settings' },
+            caption: { es: 'Elección del modelo de IA (Claude o Gemini) y control de los datos guardados y los permisos concedidos.', en: 'Choice of AI model (Claude or Gemini) and control over stored data and granted permissions.' }
+          }
+        ],
+        description: {
+          es: 'Proyecto de tesis en la UNEMI, desarrollado junto a Marlon Aguiño. NexoMail es una extensión de navegador (Manifest V3) para Chrome, Edge y Brave que integra un agente de IA dentro de Gmail y Outlook web, diseñado con la seguridad como eje central. Analiza cada correo en busca de riesgos: verifica al remitente con SPF, DKIM y DMARC; detecta dominios que imitan a bancos, marcas y contactos habituales; identifica enlaces engañosos, fraude por cambio de cuenta bancaria, hilos de conversación secuestrados y remitentes nuevos. El HTML se muestra aislado y las imágenes remotas quedan bloqueadas. Además, protege al propio asistente frente a prompt injection: los correos se le entregan como datos no confiables y se avisa si contienen instrucciones ocultas dirigidas a la IA. El agente usa tool calling con Claude o Gemini (u Ollama local) y tiene un motor de reglas de respaldo.',
+          en: 'Thesis project at UNEMI, developed together with Marlon Aguiño. NexoMail is a browser extension (Manifest V3) for Chrome, Edge and Brave that brings an AI agent into Gmail and Outlook web, designed with security at its core. It analyzes every email for risks: it verifies the sender with SPF, DKIM and DMARC; detects domains impersonating banks, brands and usual contacts; and flags deceptive links, bank account change fraud, hijacked conversation threads and first-time senders. HTML is rendered in isolation and remote images are blocked. It also protects the assistant itself against prompt injection: emails are passed to it as untrusted data, with a warning when they contain hidden instructions aimed at the AI. The agent uses tool calling with Claude or Gemini (or local Ollama) and has a rule-based fallback engine.'
+        },
+        problem: {
+          es: 'Delegar el correo a una IA sin control es riesgoso: puede enviar o borrar mensajes por error, caer en phishing o ser manipulada por un correo malicioso con instrucciones ocultas. NexoMail aplica un modelo human-in-the-loop y defensa en profundidad: las herramientas del agente solo crean propuestas, unos guardrails validan cada acción (destinatario, intención, sesión y cuenta), nada sensible se ejecuta sin aprobación del usuario y todo queda registrado en un historial de auditoría. El acceso usa OAuth 2.0 con PKCE y el servidor local solo escucha en 127.0.0.1 protegido con una clave de enlace.',
+          en: 'Handing email to an unchecked AI is risky: it may send or delete messages by mistake, fall for phishing or be manipulated by a malicious email with hidden instructions. NexoMail applies a human-in-the-loop model and defense in depth: the agent tools only create proposals, guardrails validate every action (recipient, intent, session and account), nothing sensitive runs without user approval and everything is recorded in an audit history. Access uses OAuth 2.0 with PKCE, and the local server only listens on 127.0.0.1, protected by a link key.'
+        },
+        technologies: ['Cybersecurity', 'Anti-phishing', 'SPF / DKIM / DMARC', 'Prompt Injection Defense', 'OAuth 2.0 / PKCE', 'React 19', 'TypeScript', 'Chrome Extensions (MV3)', 'Python', 'FastAPI', 'PostgreSQL', 'Claude API', 'Google Gemini', 'Gmail API', 'Microsoft Graph'],
+        repoPrivate: true,
+        repoPrivateMessage: {
+          es: 'El repositorio con el código fuente de NexoMail es confidencial y no está disponible públicamente. Puedes conocer el proyecto en «Ver detalles del proyecto», con capturas de la interfaz y la descripción de sus funciones de seguridad.',
+          en: 'The NexoMail source code repository is confidential and not publicly available. You can explore the project in "View Project Details", with interface screenshots and a description of its security features.'
+        },
+        confidentialNotice: {
+          es: 'El código fuente de NexoMail es confidencial y no se publica. Esta sección muestra la interfaz y las funciones de seguridad del proyecto.',
+          en: 'The NexoMail source code is confidential and not published. This section shows the interface and security features of the project.'
+        },
+        repoUrl: '#',
+        liveUrl: '#',
+      },
       zarahy: {
         title: {
           es: 'La Pequeña Zarahy',
@@ -211,7 +285,7 @@ class ProjectModal {
 
     this.modalRepoPrivateBtn?.addEventListener('click', (e) => {
       e.preventDefault();
-      this.openPrivateRepoAlert('talento-humano');
+      this.openPrivateRepoAlert(this.currentProjectId || 'talento-humano');
     });
 
     this.privateRepoCloseBtn?.addEventListener('click', () => this.closePrivateRepoAlert());
@@ -219,8 +293,9 @@ class ProjectModal {
     this.privateRepoBackdrop?.addEventListener('click', () => this.closePrivateRepoAlert());
 
     this.privateRepoDetailsBtn?.addEventListener('click', () => {
+      const projectId = this.currentAlertProjectId || 'talento-humano';
       this.closePrivateRepoAlert();
-      this.open('talento-humano');
+      this.open(projectId);
     });
 
     /* Escape key handler */
@@ -342,6 +417,12 @@ class ProjectModal {
     const notice = this.modal.querySelector('#modal-confidential-notice');
     if (notice) {
       notice.style.display = project.repoPrivate ? 'flex' : 'none';
+      const noticeDesc = notice.querySelector('.modal__confidential-desc');
+      if (noticeDesc && project.repoPrivate) {
+        noticeDesc.textContent = project.confidentialNotice
+          ? this.getLocalized(project.confidentialNotice, lang)
+          : (window.languageManager?.t('modal.confidentialDesc') || noticeDesc.textContent);
+      }
     }
 
     /* Technologies tags */

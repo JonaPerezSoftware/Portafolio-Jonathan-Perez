@@ -268,6 +268,17 @@
             </div>
           </div>
 
+          <div class="skill-badge animate-on-scroll" data-category="frontend">
+            <div class="skill-badge__icon" aria-hidden="true">🔷</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">TypeScript</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="60"></div>
+              </div>
+            </div>
+          </div>
+
           <!-- Backend -->
           <div class="skill-badge animate-on-scroll" data-category="backend">
             <div class="skill-badge__icon" aria-hidden="true">🟢</div>
@@ -302,6 +313,17 @@
             </div>
           </div>
 
+          <div class="skill-badge animate-on-scroll" data-category="backend">
+            <div class="skill-badge__icon" aria-hidden="true">🚀</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">FastAPI</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="60"></div>
+              </div>
+            </div>
+          </div>
+
           <!-- Bases de datos -->
           <div class="skill-badge animate-on-scroll" data-category="database">
             <div class="skill-badge__icon" aria-hidden="true">🗄️</div>
@@ -321,6 +343,17 @@
               <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
               <div class="skill-badge__bar">
                 <div class="skill-badge__bar-fill" data-level="60"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-badge animate-on-scroll" data-category="database">
+            <div class="skill-badge__icon" aria-hidden="true">🐘</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">PostgreSQL</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="55"></div>
               </div>
             </div>
           </div>
@@ -348,6 +381,17 @@
             </div>
           </div>
 
+          <div class="skill-badge animate-on-scroll" data-category="ai">
+            <div class="skill-badge__icon" aria-hidden="true">✨</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">LLMs &amp; AI Agents</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="65"></div>
+              </div>
+            </div>
+          </div>
+
           <!-- Herramientas -->
           <div class="skill-badge animate-on-scroll" data-category="tools">
             <div class="skill-badge__icon" aria-hidden="true">🔀</div>
@@ -367,6 +411,28 @@
               <span class="skill-badge__level" data-i18n="skills.levelAdvanced">Avanzado</span>
               <div class="skill-badge__bar">
                 <div class="skill-badge__bar-fill" data-level="85"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-badge animate-on-scroll" data-category="tools">
+            <div class="skill-badge__icon" aria-hidden="true">🧩</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">Chrome Extensions (MV3)</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="60"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-badge animate-on-scroll" data-category="tools">
+            <div class="skill-badge__icon" aria-hidden="true">📦</div>
+            <div class="skill-badge__info">
+              <p class="skill-badge__name">Vite</p>
+              <span class="skill-badge__level" data-i18n="skills.levelIntermediate">Intermedio</span>
+              <div class="skill-badge__bar">
+                <div class="skill-badge__bar-fill" data-level="60"></div>
               </div>
             </div>
           </div>
@@ -400,24 +466,66 @@
         <!-- Filter bar -->
         <div class="filter-bar animate-on-scroll" role="toolbar" aria-label="Filtrar proyectos">
           <button class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">Todos</button>
+          <button class="filter-btn" data-filter="react">React</button>
+          <button class="filter-btn" data-filter="typescript">TypeScript</button>
           <button class="filter-btn" data-filter="angular">Angular</button>
           <button class="filter-btn" data-filter="laravel">Laravel</button>
           <button class="filter-btn" data-filter="php">PHP</button>
           <button class="filter-btn" data-filter="javascript">JavaScript</button>
+          <button class="filter-btn" data-filter="fastapi">FastAPI</button>
           <button class="filter-btn" data-filter="mysql">MySQL</button>
+          <button class="filter-btn" data-filter="postgresql">PostgreSQL</button>
           <button class="filter-btn" data-filter="sqlserver">SQL Server</button>
           <button class="filter-btn" data-filter="html">HTML</button>
           <button class="filter-btn" data-filter="css">CSS</button>
           <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="ia-generativa">LLMs / GenAI</button>
           <button class="filter-btn" data-filter="deep-learning">Deep Learning</button>
           <button class="filter-btn" data-filter="cnn">CNN</button>
           <button class="filter-btn" data-filter="c">C/C++</button>
           <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
           <button class="filter-btn" data-filter="computer-vision">Computer Vision</button>
+          <button class="filter-btn" data-filter="chrome-extension">Chrome Extension</button>
+          <button class="filter-btn" data-filter="seguridad">Cybersecurity</button>
         </div>
 
         <!-- Projects Grid -->
         <div class="projects__grid">
+
+          <!-- Project 0: NexoMail -->
+          <article class="card card-project animate-on-scroll"
+            data-technologies="react,typescript,javascript,python,fastapi,postgresql,ia-generativa,chrome-extension,seguridad">
+            <div class="card-project__image-wrapper">
+              <figure>
+                <img src="assets/images/nexomail-01-phishing.jpg"
+                  alt="NexoMail detectando un correo de phishing de riesgo alto en la bandeja de entrada" class="card-project__image"
+                  loading="lazy" width="600" height="375" style="object-position: left top;">
+                <div class="card-project__overlay" aria-hidden="true"></div>
+              </figure>
+              <div class="card-project__badge-private"
+                data-i18n-title="projects.badgeConfidentialTitleNexo"
+                title="Repositorio confidencial">
+                <span data-i18n="projects.badgeConfidential">🔒 Confidencial</span>
+              </div>
+            </div>
+            <div class="card-project__body">
+              <h3 class="card-project__title" data-i18n="projects.nexomail.title">NexoMail — Asistente de correo con IA</h3>
+              <p class="card-project__description" data-i18n="projects.nexomail.description">Asistente de correo con IA para Gmail y Outlook construido con la seguridad como prioridad: detecta phishing y suplantaciones, y ninguna acción sensible se ejecuta sin tu aprobación. Proyecto de tesis.</p>
+              <div class="card-project__tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag tag--primary">FastAPI</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag tag--accent">LLMs</span>
+                <span class="tag tag--primary">Cybersecurity</span>
+              </div>
+              <div class="card-project__actions">
+                <button type="button" class="btn btn--ghost btn--sm js-private-repo-trigger"
+                  data-project="nexomail" data-i18n-title="projects.btnConfidentialTitleNexo" title="Repositorio confidencial" data-i18n="projects.btnRepoPrivate">🔒 Repositorio</button>
+                <button class="btn btn--secondary btn--sm" data-modal-trigger="nexomail" data-i18n="projects.btnDetails">🔍 Detalles</button>
+              </div>
+            </div>
+          </article>
 
           <!-- Project 1: La Pequeña Zarahy -->
           <article class="card card-project animate-on-scroll" data-technologies="html,css,javascript">

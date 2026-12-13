@@ -63,6 +63,10 @@ const translations = {
       levelBasic: "Básico"
     },
     projects: {
+      nexomail: {
+        title: "NexoMail — Asistente de correo con IA",
+        description: "Asistente de correo con IA para Gmail y Outlook construido con la seguridad como prioridad: detecta phishing y suplantaciones, y ninguna acción sensible se ejecuta sin tu aprobación. Proyecto de tesis."
+      },
       subtitle: "// Proyectos",
       title: "Trabajo Destacado",
       description: "Una selección de proyectos académicos, personales y profesionales.",
@@ -76,6 +80,8 @@ const translations = {
       badgeConfidential: "🔒 Confidencial",
       badgeConfidentialTitle: "Código fuente bajo acuerdo de confidencialidad empresarial",
       btnConfidentialTitle: "Código confidencial no distribuible",
+      btnConfidentialTitleNexo: "Repositorio confidencial",
+      badgeConfidentialTitleNexo: "El código fuente de este proyecto es confidencial",
       zarahy: {
         title: "La Pequeña Zarahy",
         description: "Sitio web para fundación social dedicada a apoyar a niños y familias en situación de vulnerabilidad. Diseño cálido y accesible."
@@ -201,6 +207,10 @@ const translations = {
       levelBasic: "Basic"
     },
     projects: {
+      nexomail: {
+        title: "NexoMail — AI Email Assistant",
+        description: "AI email assistant for Gmail and Outlook built security-first: it detects phishing and impersonation, and no sensitive action runs without your approval. Thesis project."
+      },
       subtitle: "// Projects",
       title: "Featured Work",
       description: "A selection of academic, personal, and professional projects.",
@@ -214,6 +224,8 @@ const translations = {
       badgeConfidential: "🔒 Confidential",
       badgeConfidentialTitle: "Source code under enterprise confidentiality agreement",
       btnConfidentialTitle: "Confidential non-distributable code",
+      btnConfidentialTitleNexo: "Confidential repository",
+      badgeConfidentialTitleNexo: "The source code of this project is confidential",
       zarahy: {
         title: "La Pequeña Zarahy",
         description: "Website for a non-profit foundation dedicated to supporting children and families in vulnerable situations. Warm, accessible design."
