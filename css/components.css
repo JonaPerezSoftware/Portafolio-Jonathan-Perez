@@ -942,3 +942,21 @@
   border-color: transparent;
   box-shadow: var(--shadow-glow-primary);
 }
+
+/* Video thumbnail in project gallery */
+.modal__thumbnail--video {
+  position: relative;
+}
+
+.modal__thumbnail--video::after {
+  content: "▶";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.25rem;
+  background: rgba(5, 10, 24, 0.45);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}

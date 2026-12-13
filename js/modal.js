@@ -27,52 +27,33 @@ class ProjectModal {
           es: 'NexoMail — Asistente de correo con IA, seguro por diseño',
           en: 'NexoMail — Secure-by-Design AI Email Assistant'
         },
-        image: 'assets/images/nexomail-01-phishing.jpg',
+        image: 'assets/images/nexomail-real-phishing.jpg',
         images: [
           {
-            src: 'assets/images/nexomail-01-phishing.jpg',
-            alt: { es: 'Detección de phishing en la bandeja', en: 'Phishing detection in the inbox' },
-            caption: { es: 'Detección de phishing: enlaces engañosos, enlaces sin HTTPS y acortadores que ocultan el destino, con nivel de riesgo y opción de verificar por otro canal.', en: 'Phishing detection: deceptive links, non-HTTPS links and shorteners hiding the destination, with a risk level and an option to verify through another channel.' }
+            video: 'assets/videos/nexomail-funcionamiento.mp4',
+            src: 'assets/images/nexomail-video-poster.jpg',
+            alt: { es: 'Video: NexoMail en funcionamiento', en: 'Video: NexoMail in action' },
+            caption: { es: 'Video explicativo: NexoMail funcionando sobre una cuenta real de Outlook, con detección de phishing, aprobación de acciones y alertas de datos sensibles.', en: 'Walkthrough video: NexoMail running on a real Outlook account, with phishing detection, action approval and sensitive-data alerts.' }
           },
           {
-            src: 'assets/images/nexomail-02-dmarc.jpg',
-            alt: { es: 'Remitente no verificado por DMARC', en: 'Sender not verified by DMARC' },
-            caption: { es: 'Verificación del remitente (SPF, DKIM y DMARC) y detección de dominios que imitan a bancos y marcas conocidas.', en: 'Sender verification (SPF, DKIM and DMARC) and detection of domains impersonating banks and well-known brands.' }
+            src: 'assets/images/nexomail-real-phishing.jpg',
+            alt: { es: 'Análisis de phishing de un correo real', en: 'Phishing analysis of a real email' },
+            caption: { es: 'Análisis de un correo real: aunque el remitente pasa DMARC y DKIM, NexoMail lo marca como phishing de riesgo alto por enlaces sin HTTPS, direcciones IP, acortadores, dominios que imitan a Microsoft y Banco Pichincha, caracteres internacionalizados, descargas ejecutables y credenciales ocultas en el enlace.', en: 'Analysis of a real email: although the sender passes DMARC and DKIM, NexoMail flags it as high-risk phishing because of non-HTTPS links, raw IP addresses, URL shorteners, domains imitating Microsoft and Banco Pichincha, internationalized characters, executable downloads and credentials hidden in the link.' }
           },
           {
-            src: 'assets/images/nexomail-03-fraude-cuenta.jpg',
-            alt: { es: 'Alerta de fraude de cambio de cuenta bancaria', en: 'Bank account change fraud alert' },
-            caption: { es: 'Alerta de fraude por cambio de cuenta bancaria e hilo de conversación secuestrado por un dominio parecido.', en: 'Bank account change fraud alert and a conversation thread hijacked by a look-alike domain.' }
+            src: 'assets/images/nexomail-real-datos-sensibles.jpg',
+            alt: { es: 'Alertas de datos sensibles antes de enviar', en: 'Sensitive data alerts before sending' },
+            caption: { es: 'Prevención de fugas de datos: antes de enviar, NexoMail detecta tarjeta, CVV, cédula, contraseña, código de verificación, cuenta bancaria y frase semilla, y el envío espera la aprobación del usuario (datos de prueba).', en: 'Data leak prevention: before sending, NexoMail detects card number, CVV, national ID, password, verification code, bank account and seed phrase, and the email waits for user approval (test data).' }
           },
           {
-            src: 'assets/images/nexomail-04-acciones.jpg',
-            alt: { es: 'Acciones pendientes de aprobación', en: 'Actions pending approval' },
-            caption: { es: 'Human-in-the-loop: el agente solo propone; nada se envía, borra ni recupera hasta que el usuario lo aprueba.', en: 'Human-in-the-loop: the agent only proposes; nothing is sent, deleted or restored until the user approves it.' }
-          },
-          {
-            src: 'assets/images/nexomail-05-consentimiento.jpg',
-            alt: { es: 'Consentimiento antes de conectar Gmail', en: 'Consent before connecting Gmail' },
-            caption: { es: 'Consentimiento informado antes de conectar la cuenta: qué datos se usan, dónde se guardan y cómo borrarlos.', en: 'Informed consent before connecting the account: what data is used, where it is stored and how to delete it.' }
-          },
-          {
-            src: 'assets/images/nexomail-06-auditoria.jpg',
+            src: 'assets/images/nexomail-real-historial.jpg',
             alt: { es: 'Historial de auditoría', en: 'Audit history' },
-            caption: { es: 'Auditoría completa: cada consulta, propuesta, aprobación, rechazo o error queda registrado y se puede exportar.', en: 'Full audit trail: every query, proposal, approval, rejection or error is recorded and can be exported.' }
+            caption: { es: 'Historial de auditoría: cada propuesta, aprobación y rechazo queda registrado con su hora, se puede filtrar por tipo y fecha, y exportar.', en: 'Audit history: every proposal, approval and rejection is recorded with its time, can be filtered by type and date, and exported.' }
           },
           {
-            src: 'assets/images/nexomail-07-chat.jpg',
-            alt: { es: 'Chat con el agente', en: 'Chat with the agent' },
-            caption: { es: 'Chat con el agente: resumen del día que señala los correos peligrosos y advierte no abrir sus enlaces.', en: 'Chat with the agent: a daily summary that flags dangerous emails and warns against opening their links.' }
-          },
-          {
-            src: 'assets/images/nexomail-08-redactar.jpg',
-            alt: { es: 'Redactar un correo nuevo', en: 'Composing a new email' },
-            caption: { es: 'Redacción con formato, Cc y adjuntos; el envío queda como propuesta en Acciones hasta aprobarlo.', en: 'Rich-text compose with Cc and attachments; sending stays as a proposal in Actions until approved.' }
-          },
-          {
-            src: 'assets/images/nexomail-09-modelo-ia.jpg',
-            alt: { es: 'Ajustes del modelo de IA', en: 'AI model settings' },
-            caption: { es: 'Elección del modelo de IA (Claude o Gemini) y control de los datos guardados y los permisos concedidos.', en: 'Choice of AI model (Claude or Gemini) and control over stored data and granted permissions.' }
+            src: 'assets/images/nexomail-real-chat.jpg',
+            alt: { es: 'Chat con el agente de IA', en: 'Chat with the AI agent' },
+            caption: { es: 'Chat con el agente (Claude Opus 5.5) conectado a una cuenta real de Outlook, mostrando correos peligrosos y acciones pendientes en todo momento.', en: 'Chat with the agent (Claude Opus 5.5) connected to a real Outlook account, with dangerous emails and pending actions always visible.' }
           }
         ],
         description: {
@@ -345,6 +326,8 @@ class ProjectModal {
       /* Video handling */
       if (mainImage) mainImage.style.display = 'none';
       if (mainVideo) {
+        mainVideo.autoplay = true;
+        mainVideo.poster = '';
         mainVideo.src = project.video;
         mainVideo.style.display = 'block';
       }
@@ -354,21 +337,47 @@ class ProjectModal {
         thumbnailsContainer.style.display = 'none';
       }
     } else if (project.images && project.images.length > 1) {
-      /* Multi-image gallery */
-      const firstImg = project.images[0];
-      const firstAlt = this.getLocalized(firstImg.alt, lang);
-      const firstCaption = this.getLocalized(firstImg.caption, lang);
+      /* Multi-item gallery: images and, optionally, videos */
+      const showItem = (item) => {
+        const itemAlt = this.getLocalized(item.alt, lang);
+        const itemCaption = this.getLocalized(item.caption, lang);
+        if (item.video) {
+          mainImage.style.display = 'none';
+          if (mainVideo) {
+            mainVideo.autoplay = false;
+            mainVideo.muted = false;
+            mainVideo.poster = item.src || '';
+            if (mainVideo.getAttribute('src') !== item.video) mainVideo.src = item.video;
+            mainVideo.setAttribute('aria-label', itemAlt);
+            mainVideo.style.display = 'block';
+          }
+        } else {
+          if (mainVideo) {
+            mainVideo.pause();
+            mainVideo.style.display = 'none';
+          }
+          mainImage.style.display = 'block';
+          mainImage.style.opacity = '0.4';
+          setTimeout(() => {
+            mainImage.src = item.src;
+            mainImage.alt = itemAlt;
+            mainImage.style.opacity = '1';
+          }, 150);
+        }
+        imageCaption.textContent = itemCaption || '';
+        imageCaption.style.display = itemCaption ? 'block' : 'none';
+      };
 
-      mainImage.src = firstImg.src;
-      mainImage.alt = firstAlt;
-      imageCaption.textContent = firstCaption || '';
-      imageCaption.style.display = firstCaption ? 'block' : 'none';
+      showItem(project.images[0]);
 
       thumbnailsContainer.innerHTML = project.images
         .map((img, idx) => {
           const imgAlt = this.getLocalized(img.alt, lang);
+          const label = img.video
+            ? (lang === 'en' ? 'Play video' : 'Reproducir video')
+            : (lang === 'en' ? 'View image' : 'Ver imagen');
           return `
-            <button type="button" class="modal__thumbnail ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="${lang === 'en' ? 'View image' : 'Ver imagen'} ${idx + 1}: ${imgAlt}">
+            <button type="button" class="modal__thumbnail ${img.video ? 'modal__thumbnail--video' : ''} ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="${label} ${idx + 1}: ${imgAlt}">
               <img src="${img.src}" alt="${imgAlt}" loading="lazy">
             </button>
           `;
@@ -381,20 +390,7 @@ class ProjectModal {
         thumb.addEventListener('click', () => {
           thumbBtns.forEach(t => t.classList.remove('active'));
           thumb.classList.add('active');
-          const index = parseInt(thumb.dataset.index, 10);
-          const selected = project.images[index];
-          const selAlt = this.getLocalized(selected.alt, lang);
-          const selCaption = this.getLocalized(selected.caption, lang);
-
-          /* Smooth image fade */
-          mainImage.style.opacity = '0.4';
-          setTimeout(() => {
-            mainImage.src = selected.src;
-            mainImage.alt = selAlt;
-            imageCaption.textContent = selCaption || '';
-            imageCaption.style.display = selCaption ? 'block' : 'none';
-            mainImage.style.opacity = '1';
-          }, 150);
+          showItem(project.images[parseInt(thumb.dataset.index, 10)]);
         });
       });
     } else {
